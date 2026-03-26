@@ -1,0 +1,31 @@
+# Unreal Engine .gitignore
+
+# Compiled binaries / intermediates
+Binaries/
+Intermediate/
+DerivedDataCache/
+
+# Build artifacts
+Build/
+
+# Saved data (local settings, autosaves, logs)
+Saved/
+
+# IDE project files
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vs/
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Plugin binaries (compiled per-machine)
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
